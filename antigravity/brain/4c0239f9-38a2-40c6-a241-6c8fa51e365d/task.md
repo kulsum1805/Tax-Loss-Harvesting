@@ -1,0 +1,24 @@
+- [x] Setup dependencies (Tailwind CSS, Lucide React, etc.)
+- [x] Create types (`types/index.ts`)
+- [x] Create constants (`constants/index.ts`)
+- [x] Create utilities (`utils/taxCalculator.ts`)
+- [x] Create API Service (`services/api.ts`)
+- [x] Create Context (`context/TaxHarvestingContext.tsx`)
+- [x] Create Hooks (`hooks/useTaxHarvesting.ts`)
+- [x] Create Reusable UI Components:
+  - [x] `Badge.tsx`
+  - [x] `Checkbox.tsx`
+  - [x] `Loader.tsx`
+  - [x] `EmptyState.tsx`
+  - [x] `SummaryItem.tsx`
+  - [x] `TaxSavingsBanner.tsx`
+- [x] Create Core Page Components:
+  - [x] `Header.tsx`
+  - [x] `Footer.tsx`
+  - [x] `CapitalGainCard.tsx`
+  - [x] `HoldingRow.tsx`
+  - [x] `HoldingTable.tsx`
+- [x] Create main pages:
+  - [x] `Dashboard.tsx`
+- [x] Configure `App.tsx` and Styling
+- [x] Verify build and functionality
